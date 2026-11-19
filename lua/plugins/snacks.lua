@@ -2,15 +2,13 @@ return {
   {
     "folke/snacks.nvim",
     opts = {
-      -- Schakel de snacks file explorer volledig uit bij het opstarten van een map
-      explorer = {
-        enabled = false,
-      },
-      -- Dit zorgt ervoor dat de snacks picker mappen niet kaapt
+      explorer = { enabled = false },
       picker = {
         sources = {
-          explorer = {
-            enabled = false,
+          files = {
+            hidden = true,
+            -- Zet op true als je ook bestanden wilt zien die zelf in .gitignore staan:
+            ignored = false,
           },
         },
       },

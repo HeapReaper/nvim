@@ -11,7 +11,7 @@ My personal NeoVim setup to make NeoVim my great text editor & IDE
 1. `mkdir -p ~/nvim-backup`
 2. `cp -a ~/.config/nvim ~/nvim-backup/config-nvim 2>/dev/null || true`
 3. Optional: `rm -rf ~/.config/nvim`
-4. `git clone https://codeberg.org/HeapReaper/nvim-config.git ~/.config/nvim`
+4. `git clone https://github.com/HeapReaper/nvim.git ~/.config/nvim`
 
 ## Configure capslock as escape
 

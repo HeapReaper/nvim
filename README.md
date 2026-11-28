@@ -4,7 +4,7 @@ My personal NeoVim setup to make NeoVim my great text editor & IDE
 
 ## Installing NeoVim
 
-1. `sudo apt install -y git curl unzip ripgrep fd-find neovim`
+1. `sudo apt install -y git curl unzip ripgrep fd-find neovim build-essential`
 
 ## Configure NeoVim to use this config
 

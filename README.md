@@ -15,7 +15,7 @@ My personal NeoVim setup to make NeoVim my great text editor & IDE
 
 ## Configure capslock as escape
 
-1. (On Linux) `gsettings set org.gnome.desktop.input-sources xkb-options "['caps:escape']`
+1. (On Linux) `gsettings set org.gnome.desktop.input-sources xkb-options "['caps:escape']"`
 
 ## Setting up a terminal background
 
